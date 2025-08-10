@@ -1,0 +1,16 @@
+{
+  "name": "k8s-nodeapp-mysql",
+  "version": "1.0.0",
+  "description": "Node.js MySQL app equivalent to Flask example",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "mysql2": "^3.9.0"
+  }
+}
+
